@@ -6,3 +6,4 @@ hash-check
 boggle-driver
 hw6_tests/
 *.dSYM/
+hw6_tests.tar.gz
